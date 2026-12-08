@@ -1,0 +1,7 @@
+Build an entry for the make.fun bounty "One sentence that makes a stranger smile" (slug: u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083, $2, top 3, free entry).
+
+Write a Python script main.py that writes exactly ONE sentence (at most 280 characters) to entry.txt (via MAKEFUN_OUTPUT_DIR, default /output, file mode 644).
+
+The sentence: a warm, witty line about offering shelter to a stranger in the rain. Use hyper-specific detail (a spare umbrella carried 214 days, the stranger soaked at 8:47 on a Tuesday) and end with a warm direct quote from the stranger as the final twist, so it lands as genuine warmth first and a joke second. No em-dash. One sentence only, one line only.
+
+Keep the entry clearly different from the Account 1 variation for the same bounty.
