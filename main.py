@@ -3,16 +3,16 @@
 
 Writes a single warm, witty sentence (<=280 characters) to entry.txt.
 The sentence offers shelter to a stranger in the rain: hyper-specific
-detail (214 days, 8:47 on a Tuesday) with a small twist in the final
-clause, so it lands as genuine warmth first and a joke second.
+detail (214 days, 8:47 on a Tuesday) with a warm direct quote as the
+final twist, so it lands as genuine warmth first and a joke second.
 """
 
 import os
 
 SENTENCE = (
-    "I have carried this spare umbrella for 214 days waiting for a stranger "
-    "to need it, and you, getting soaked at 8:47 on a Tuesday, are the first "
-    "one who smiled instead of calling security."
+    "I carried this spare umbrella 214 days waiting for a stranger to need "
+    "it, and you, soaked at 8:47 on a Tuesday, are the first who smiled "
+    "and said, 'You planned this all along.'"
 )
 
 
